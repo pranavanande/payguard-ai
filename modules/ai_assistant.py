@@ -14,12 +14,19 @@ SYSTEM_GUARDRAIL = (
 )
 
 
+REQUEST_TIMEOUT_MS = 25_000   # one Gemini call may take at most 25 s
+TOTAL_DEADLINE_S = 45         # give up on all fallbacks after 45 s and show the rule-based text
+
+
 def get_client():
     api_key = get_secret("GEMINI_API_KEY")
     if not api_key or api_key == "your-key-here":
         return None
     from google import genai
-    return genai.Client(api_key=api_key)
+    from google.genai import types
+    # Hard per-request time limit and no hidden SDK retries, so a slow model can never freeze the page.
+    return genai.Client(api_key=api_key, http_options=types.HttpOptions(
+        timeout=REQUEST_TIMEOUT_MS, retry_options=types.HttpRetryOptions(attempts=1)))
 
 
 def _version_key(name: str) -> tuple:
@@ -58,6 +65,7 @@ def resolve_model() -> str:
 
 
 BUSY = ("503", "UNAVAILABLE", "500", "INTERNAL", "DEADLINE")        # temporary: retry once, then move on
+TIMEOUT = ("timed out", "Timeout", "TIMEOUT", "ReadTimeout", "ConnectTimeout")  # too slow: move on
 QUOTA = ("429", "RESOURCE_EXHAUSTED")                               # daily/minute quota: move on immediately
 RETIRED = ("404", "NOT_FOUND", "403", "PERMISSION_DENIED")          # model retired/not allowed: move on
 MAX_FALLBACK_MODELS = 6
@@ -78,8 +86,12 @@ def ask(prompt: str, system: str = SYSTEM_GUARDRAIL, json_mode: bool = False) ->
     first = resolve_model()
     candidates = [first] + [m for m in available_models() if m != first and "flash" in m]
     last_error = None
+    started = time.monotonic()
     for model in candidates[:MAX_FALLBACK_MODELS]:
         for attempt in range(2):
+            if time.monotonic() - started > TOTAL_DEADLINE_S:
+                tried.append("stopped after 45 s")
+                raise GeminiUnavailable("Gemini is unavailable right now (" + "; ".join(tried) + ").", last_error)
             try:
                 resp = client.models.generate_content(
                     model=model, contents=prompt,
@@ -96,6 +108,9 @@ def ask(prompt: str, system: str = SYSTEM_GUARDRAIL, json_mode: bool = False) ->
                 if any(code in msg for code in QUOTA):
                     tried.append(f"{model}: quota used up")
                     break                      # this model's allowance is gone; try the next model
+                if any(code in msg for code in TIMEOUT) or type(e).__name__.endswith("Timeout"):
+                    tried.append(f"{model}: too slow")
+                    break                      # don't wait on a slow model twice; try the next one
                 if any(code in msg for code in RETIRED):
                     tried.append(f"{model}: not available to this key")
                     break

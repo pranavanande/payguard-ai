@@ -2,6 +2,8 @@
 
 **AI-powered pre-payment analytics and value-based care intelligence for US health plans.**
 
+**Live demo:** https://payguard-ai-99.streamlit.app
+
 PayGuard checks health-insurance claims *before* they are paid, ranks the risky ones for human review, explains every flag in plain English, and measures hospital value (cost vs quality). Built with Streamlit, scikit-learn and Google Gemini on a synthetic dataset of ~24,000 claims.
 
 > All claims, providers, members and hospitals are **synthetic**. US benchmarks (CMS FY 2025 improper payment rates) are real.

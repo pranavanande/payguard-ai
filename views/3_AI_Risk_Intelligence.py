@@ -69,6 +69,9 @@ with tab1:
     labels = {r.claim_id: f"{r.risk_tier.upper()} · {r.claim_id} · {r.provider_name} · {r.procedure_desc} · "
                           f"{fmt_currency(r.allowed_amount)}" for r in pool.itertuples()}
     cid = st.selectbox("Choose a claim (riskiest first)", list(labels), format_func=labels.get)
+    st.caption(f"Showing all {len(pool):,} pending claims, riskiest first. Scroll the list to reach Medium and Low."
+               if show_all else
+               f"Showing the {len(pool):,} held claims (Critical + High). Switch on the toggle to see all {len(queue):,}.")
     row = pool[pool.claim_id == cid].iloc[0]
 
     m1, m2, m3, m4 = st.columns(4, gap="small")
