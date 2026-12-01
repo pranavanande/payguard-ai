@@ -1,0 +1,161 @@
+provider_id,provider_name,npi,provider_type,specialty,state,network_status,years_in_network
+PRV0001,North Judithbury Urgent Care,1096966851,Outpatient Clinic,Urgent Care,NY,In-Network,22
+PRV0002,Walker Family Medicine Associates,1033671300,Physician Group,Family Medicine,TX,In-Network,13
+PRV0003,Doyle Diagnostics Lab,1746810767,Laboratory,Clinical Laboratory,MT,In-Network,20
+PRV0004,New Roberttown Urgent Care,1857609454,Outpatient Clinic,Urgent Care,NY,In-Network,7
+PRV0005,Davis OB/GYN Associates,1892244519,Physician Group,OB/GYN,GA,In-Network,13
+PRV0006,Hall Medical Supply,1040419557,DME Supplier,Durable Medical Equipment,OK,Out-of-Network,10
+PRV0007,New Jamesside Urgent Care,1802509538,Outpatient Clinic,Urgent Care,IL,Out-of-Network,18
+PRV0008,Robinsonshire Urgent Care,1804101974,Outpatient Clinic,Urgent Care,TX,In-Network,12
+PRV0009,Ramirez Internal Medicine Associates,1302025286,Physician Group,Internal Medicine,NY,In-Network,22
+PRV0010,Booth Internal Medicine Associates,1662955621,Physician Group,Internal Medicine,FL,In-Network,0
+PRV0011,Blake OB/GYN Associates,1852958315,Physician Group,OB/GYN,OK,In-Network,1
+PRV0012,Moore Diagnostics Lab,1802720307,Laboratory,Clinical Laboratory,TX,In-Network,9
+PRV0013,Petersonberg Medical Center,1647934110,Hospital,Acute Care Hospital,OH,In-Network,7
+PRV0014,Port Matthew Urgent Care,1699664353,Outpatient Clinic,Urgent Care,NM,In-Network,24
+PRV0015,Davis Orthopedics Associates,1840935233,Physician Group,Orthopedics,IL,In-Network,6
+PRV0016,Davis Internal Medicine Associates,1016165271,Physician Group,Internal Medicine,NY,In-Network,7
+PRV0017,Cassandraton Medical Center,1834752126,Hospital,Acute Care Hospital,NY,In-Network,10
+PRV0018,Blair Family Medicine Associates,1777882944,Physician Group,Family Medicine,OH,In-Network,2
+PRV0019,South Christianport Imaging Center,1743358459,Outpatient Clinic,Imaging Center,TX,In-Network,14
+PRV0020,Barbaraland Regional Health,1072782596,Hospital,Acute Care Hospital,NM,In-Network,3
+PRV0021,Lake Jeremyport Physical Therapy,1596577790,Outpatient Clinic,Physical Therapy,NM,In-Network,23
+PRV0022,Galloway OB/GYN Associates,1832327585,Physician Group,OB/GYN,MT,In-Network,0
+PRV0023,Wyatt Medical Supply,1133387589,DME Supplier,Durable Medical Equipment,NY,In-Network,18
+PRV0024,Delacruz Diagnostics Lab,1673943641,Laboratory,Clinical Laboratory,MT,Out-of-Network,4
+PRV0025,Ramirezstad Physical Therapy,1163321405,Outpatient Clinic,Physical Therapy,GA,In-Network,10
+PRV0026,Martin Orthopedics Associates,1706287103,Physician Group,Orthopedics,OH,In-Network,0
+PRV0027,Kelly Cardiology Associates,1746485752,Physician Group,Cardiology,OK,In-Network,19
+PRV0028,Santiago Cardiology Associates,1477692630,Physician Group,Cardiology,FL,Out-of-Network,15
+PRV0029,Miles Endocrinology Associates,1542796440,Physician Group,Endocrinology,OK,In-Network,10
+PRV0030,New Cynthiaside Imaging Center,1102355940,Outpatient Clinic,Imaging Center,NY,Out-of-Network,6
+PRV0031,East Steven Physical Therapy,1477914864,Outpatient Clinic,Physical Therapy,OK,In-Network,24
+PRV0032,Nelson Medical Supply,1671412851,DME Supplier,Durable Medical Equipment,OH,In-Network,20
+PRV0033,Schaefer OB/GYN Associates,1427878911,Physician Group,OB/GYN,CA,In-Network,4
+PRV0034,Watts Endocrinology Associates,1286851511,Physician Group,Endocrinology,NM,In-Network,22
+PRV0035,Robinson OB/GYN Associates,1538703676,Physician Group,OB/GYN,TX,In-Network,14
+PRV0036,Nguyen Family Medicine Associates,1410092134,Physician Group,Family Medicine,TX,In-Network,17
+PRV0037,Tate Internal Medicine Associates,1175339653,Physician Group,Internal Medicine,TX,In-Network,10
+PRV0038,Brown Pulmonology Associates,1464395996,Physician Group,Pulmonology,NY,In-Network,20
+PRV0039,Underwood Cardiology Associates,1454073612,Physician Group,Cardiology,FL,Out-of-Network,21
+PRV0040,Richardland Medical Center,1039127555,Hospital,Acute Care Hospital,MT,In-Network,4
+PRV0041,Clark Family Medicine Associates,1224448817,Physician Group,Family Medicine,NY,In-Network,14
+PRV0042,Jasonfort Urgent Care,1044328707,Outpatient Clinic,Urgent Care,IL,In-Network,9
+PRV0043,Wilkersonmouth Imaging Center,1091504712,Outpatient Clinic,Imaging Center,IL,In-Network,20
+PRV0044,Thomas Cardiology Associates,1620445038,Physician Group,Cardiology,IL,In-Network,20
+PRV0045,East Julie Imaging Center,1881613611,Outpatient Clinic,Imaging Center,NM,In-Network,20
+PRV0046,Juliechester Physical Therapy,1578234947,Outpatient Clinic,Physical Therapy,NY,In-Network,19
+PRV0047,Hurst Endocrinology Associates,1482461231,Physician Group,Endocrinology,NM,Out-of-Network,12
+PRV0048,Ross Endocrinology Associates,1416519428,Physician Group,Endocrinology,FL,In-Network,9
+PRV0049,East William Urgent Care,1239816985,Outpatient Clinic,Urgent Care,IL,In-Network,3
+PRV0050,Davis Family Medicine Associates,1375200431,Physician Group,Family Medicine,NY,In-Network,5
+PRV0051,Williams Orthopedics Associates,1329753204,Physician Group,Orthopedics,FL,In-Network,8
+PRV0052,Rodriguez Family Medicine Associates,1617169010,Physician Group,Family Medicine,OK,Out-of-Network,7
+PRV0053,Port Erin Imaging Center,1824713216,Outpatient Clinic,Imaging Center,OH,In-Network,12
+PRV0054,South Patrickmouth Medical Center,1481891310,Hospital,Acute Care Hospital,GA,In-Network,21
+PRV0055,Tashatown Urgent Care,1723952644,Outpatient Clinic,Urgent Care,CA,In-Network,13
+PRV0056,Lake Nicoleview Urgent Care,1259340052,Outpatient Clinic,Urgent Care,TX,In-Network,18
+PRV0057,Mack Pulmonology Associates,1452974408,Physician Group,Pulmonology,OH,In-Network,23
+PRV0058,Danielchester Medical Center,1572597239,Hospital,Acute Care Hospital,IL,In-Network,14
+PRV0059,Moore Internal Medicine Associates,1470904706,Physician Group,Internal Medicine,GA,In-Network,23
+PRV0060,Smith OB/GYN Associates,1152455974,Physician Group,OB/GYN,OH,In-Network,11
+PRV0061,Teresaburgh Regional Health,1896993870,Hospital,Acute Care Hospital,FL,Out-of-Network,2
+PRV0062,Romero Family Medicine Associates,1649670911,Physician Group,Family Medicine,CA,In-Network,13
+PRV0063,Port Colleenhaven Medical Center,1150947407,Hospital,Acute Care Hospital,TX,In-Network,0
+PRV0064,East Nathaniel Physical Therapy,1428335796,Outpatient Clinic,Physical Therapy,MT,In-Network,18
+PRV0065,New Stephanie Regional Health,1828105973,Hospital,Acute Care Hospital,FL,In-Network,5
+PRV0066,New Mariotown Medical Center,1107760229,Hospital,Acute Care Hospital,FL,In-Network,2
+PRV0067,West Natashaport Medical Center,1592076955,Hospital,Acute Care Hospital,FL,In-Network,10
+PRV0068,Allen Family Medicine Associates,1604108271,Physician Group,Family Medicine,FL,Out-of-Network,8
+PRV0069,Allen Endocrinology Associates,1686278931,Physician Group,Endocrinology,NY,In-Network,6
+PRV0070,Bradley Orthopedics Associates,1282995981,Physician Group,Orthopedics,NM,In-Network,3
+PRV0071,Miller Internal Medicine Associates,1499511849,Physician Group,Internal Medicine,MT,In-Network,3
+PRV0072,Dennis Endocrinology Associates,1158399549,Physician Group,Endocrinology,CA,Out-of-Network,9
+PRV0073,Cabrera Diagnostics Lab,1702271343,Laboratory,Clinical Laboratory,NY,In-Network,11
+PRV0074,Spence Pulmonology Associates,1887968389,Physician Group,Pulmonology,IL,Out-of-Network,17
+PRV0075,Patel Cardiology Associates,1106630719,Physician Group,Cardiology,OK,In-Network,21
+PRV0076,Martinez Internal Medicine Associates,1109729510,Physician Group,Internal Medicine,MT,In-Network,14
+PRV0077,Keller Orthopedics Associates,1011072417,Physician Group,Orthopedics,IL,In-Network,11
+PRV0078,West Allison Medical Center,1265823122,Hospital,Acute Care Hospital,GA,In-Network,11
+PRV0079,Brandtside General Hospital,1271734651,Hospital,Acute Care Hospital,CA,In-Network,22
+PRV0080,Lake Larry Physical Therapy,1099529569,Outpatient Clinic,Physical Therapy,NM,Out-of-Network,24
+PRV0081,Samuelhaven Regional Health,1255517593,Hospital,Acute Care Hospital,FL,In-Network,20
+PRV0082,Hayes Pulmonology Associates,1899194256,Physician Group,Pulmonology,IL,In-Network,16
+PRV0083,East Caleb Physical Therapy,1612655288,Outpatient Clinic,Physical Therapy,OH,In-Network,6
+PRV0084,Smith Family Medicine Associates,1407963096,Physician Group,Family Medicine,TX,In-Network,20
+PRV0085,Spencer Family Medicine Associates,1013115326,Physician Group,Family Medicine,GA,In-Network,22
+PRV0086,Chapman Internal Medicine Associates,1004926034,Physician Group,Internal Medicine,IL,In-Network,20
+PRV0087,North Jeanton Physical Therapy,1882042072,Outpatient Clinic,Physical Therapy,OH,In-Network,7
+PRV0088,Perez Endocrinology Associates,1602217113,Physician Group,Endocrinology,OH,Out-of-Network,3
+PRV0089,Whitehead Endocrinology Associates,1761515116,Physician Group,Endocrinology,NY,In-Network,11
+PRV0090,Heath Internal Medicine Associates,1410574924,Physician Group,Internal Medicine,OK,In-Network,17
+PRV0091,Jones Orthopedics Associates,1485854826,Physician Group,Orthopedics,FL,In-Network,2
+PRV0092,West Elizabeth Imaging Center,1403902691,Outpatient Clinic,Imaging Center,TX,In-Network,1
+PRV0093,Lewis Family Medicine Associates,1014174498,Physician Group,Family Medicine,OK,In-Network,13
+PRV0094,Anderson OB/GYN Associates,1674481662,Physician Group,OB/GYN,NY,In-Network,1
+PRV0095,Walls Pulmonology Associates,1003941260,Physician Group,Pulmonology,IL,Out-of-Network,11
+PRV0096,Sanchezfort Regional Health,1370406030,Hospital,Acute Care Hospital,TX,In-Network,19
+PRV0097,Aguirre Family Medicine Associates,1338739145,Physician Group,Family Medicine,GA,In-Network,13
+PRV0098,Lee Endocrinology Associates,1229033600,Physician Group,Endocrinology,NY,In-Network,11
+PRV0099,Davis Family Medicine Associates,1223460564,Physician Group,Family Medicine,GA,In-Network,10
+PRV0100,Jordan Medical Supply,1520215493,DME Supplier,Durable Medical Equipment,CA,In-Network,17
+PRV0101,Henderson Diagnostics Lab,1846534967,Laboratory,Clinical Laboratory,TX,In-Network,3
+PRV0102,Shieldston Imaging Center,1822344302,Outpatient Clinic,Imaging Center,MT,In-Network,24
+PRV0103,Nunez Internal Medicine Associates,1853066066,Physician Group,Internal Medicine,OK,In-Network,15
+PRV0104,Joyce Medical Supply,1385112891,DME Supplier,Durable Medical Equipment,FL,In-Network,15
+PRV0105,North Richardmouth Imaging Center,1370629806,Outpatient Clinic,Imaging Center,TX,In-Network,10
+PRV0106,East Jamesside Imaging Center,1529475622,Outpatient Clinic,Imaging Center,NY,In-Network,7
+PRV0107,West Cardiology Associates,1376560039,Physician Group,Cardiology,MT,In-Network,11
+PRV0108,Henderson Internal Medicine Associates,1515212139,Physician Group,Internal Medicine,NM,In-Network,14
+PRV0109,Ramirez Orthopedics Associates,1583153633,Physician Group,Orthopedics,CA,In-Network,16
+PRV0110,Wright Diagnostics Lab,1221655996,Laboratory,Clinical Laboratory,FL,In-Network,4
+PRV0111,Leblanc Orthopedics Associates,1473738995,Physician Group,Orthopedics,NM,In-Network,20
+PRV0112,Ramos Endocrinology Associates,1502485476,Physician Group,Endocrinology,OH,Out-of-Network,21
+PRV0113,Callahan Orthopedics Associates,1660052757,Physician Group,Orthopedics,CA,In-Network,6
+PRV0114,North Deniseside General Hospital,1467362438,Hospital,Acute Care Hospital,OH,In-Network,1
+PRV0115,Huff Internal Medicine Associates,1050352588,Physician Group,Internal Medicine,IL,In-Network,20
+PRV0116,Novak Diagnostics Lab,1050011124,Laboratory,Clinical Laboratory,IL,In-Network,7
+PRV0117,East Richard Physical Therapy,1155695000,Outpatient Clinic,Physical Therapy,FL,In-Network,7
+PRV0118,Lewisfurt Imaging Center,1393005739,Outpatient Clinic,Imaging Center,OH,Out-of-Network,10
+PRV0119,Barrera Cardiology Associates,1638258349,Physician Group,Cardiology,TX,In-Network,16
+PRV0120,South Aaron General Hospital,1457479177,Hospital,Acute Care Hospital,NM,Out-of-Network,1
+PRV0121,Bakermouth Regional Health,1404620825,Hospital,Acute Care Hospital,FL,In-Network,19
+PRV0122,Rodneyside Regional Health,1129652183,Hospital,Acute Care Hospital,FL,In-Network,23
+PRV0123,Stanley Pulmonology Associates,1300265531,Physician Group,Pulmonology,IL,In-Network,18
+PRV0124,Tucker Orthopedics Associates,1420053929,Physician Group,Orthopedics,TX,In-Network,10
+PRV0125,Lee Endocrinology Associates,1828329262,Physician Group,Endocrinology,GA,In-Network,5
+PRV0126,Robinson Endocrinology Associates,1721467470,Physician Group,Endocrinology,GA,In-Network,12
+PRV0127,Brown Orthopedics Associates,1758652518,Physician Group,Orthopedics,NM,In-Network,20
+PRV0128,Fitzgerald Endocrinology Associates,1037104930,Physician Group,Endocrinology,MT,In-Network,22
+PRV0129,Brown Family Medicine Associates,1275710046,Physician Group,Family Medicine,TX,Out-of-Network,23
+PRV0130,Brianshire General Hospital,1568882672,Hospital,Acute Care Hospital,OK,In-Network,4
+PRV0131,Woods Orthopedics Associates,1896049564,Physician Group,Orthopedics,CA,In-Network,0
+PRV0132,Calhoun Diagnostics Lab,1241985336,Laboratory,Clinical Laboratory,OK,In-Network,21
+PRV0133,North Susan Medical Center,1500555839,Hospital,Acute Care Hospital,NY,In-Network,19
+PRV0134,Miller Endocrinology Associates,1552447295,Physician Group,Endocrinology,IL,In-Network,18
+PRV0135,North Brooke Medical Center,1793067201,Hospital,Acute Care Hospital,NM,In-Network,8
+PRV0136,Leonard Orthopedics Associates,1478213229,Physician Group,Orthopedics,FL,Out-of-Network,9
+PRV0137,Young Medical Supply,1387778289,DME Supplier,Durable Medical Equipment,GA,In-Network,3
+PRV0138,Wilson Endocrinology Associates,1306531715,Physician Group,Endocrinology,CA,In-Network,12
+PRV0139,New Brooke Physical Therapy,1019744331,Outpatient Clinic,Physical Therapy,NM,Out-of-Network,15
+PRV0140,Harvey Pulmonology Associates,1352353303,Physician Group,Pulmonology,TX,In-Network,7
+PRV0141,Barnes Family Medicine Associates,1022340818,Physician Group,Family Medicine,NY,In-Network,23
+PRV0142,Silva Cardiology Associates,1276781564,Physician Group,Cardiology,TX,In-Network,14
+PRV0143,Mills Medical Supply,1373969367,DME Supplier,Durable Medical Equipment,OK,In-Network,13
+PRV0144,Jamesmouth Medical Center,1642133475,Hospital,Acute Care Hospital,GA,In-Network,21
+PRV0145,Allen Orthopedics Associates,1886289938,Physician Group,Orthopedics,FL,Out-of-Network,12
+PRV0146,Foster Endocrinology Associates,1256257796,Physician Group,Endocrinology,GA,In-Network,11
+PRV0147,Powers OB/GYN Associates,1066760080,Physician Group,OB/GYN,TX,In-Network,20
+PRV0148,Evans Orthopedics Associates,1584705885,Physician Group,Orthopedics,CA,In-Network,10
+PRV0149,Stewart OB/GYN Associates,1096527735,Physician Group,OB/GYN,GA,In-Network,20
+PRV0150,Walton Endocrinology Associates,1873318815,Physician Group,Endocrinology,FL,In-Network,0
+PRV0151,North Stephenshire Urgent Care,1267999511,Outpatient Clinic,Urgent Care,IL,In-Network,24
+PRV0152,Ferrell Diagnostics Lab,1440729766,Laboratory,Clinical Laboratory,OH,In-Network,24
+PRV0153,Jones Cardiology Associates,1217720410,Physician Group,Cardiology,MT,In-Network,16
+PRV0154,New Joseph General Hospital,1199735276,Hospital,Acute Care Hospital,CA,In-Network,6
+PRV0155,Mahoney OB/GYN Associates,1400026281,Physician Group,OB/GYN,OH,In-Network,1
+PRV0156,East Mikeburgh Physical Therapy,1857837733,Outpatient Clinic,Physical Therapy,IL,In-Network,23
+PRV0157,Kim Pulmonology Associates,1686422440,Physician Group,Pulmonology,FL,In-Network,0
+PRV0158,Cherylhaven Regional Health,1665488320,Hospital,Acute Care Hospital,NM,In-Network,20
+PRV0159,Lake Lisaport Imaging Center,1211081634,Outpatient Clinic,Imaging Center,TX,Out-of-Network,15
+PRV0160,East Josephville Physical Therapy,1004050112,Outpatient Clinic,Physical Therapy,GA,In-Network,12
